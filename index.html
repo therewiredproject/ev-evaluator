@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>
+    Rewired EV Evaluator
+  </title>
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="page-header">
+
+      <img
+        src="images/rewired-logo.png"
+        class="top-logo"
+        alt="Rewired Logo"
+      >
+
+      <h1>
+        EV Exchange Evaluation
+      </h1>
+
+      <p class="subtitle">
+        Get an instant estimated value for your EV
+      </p>
+
+    </div>
+
+    <div class="card">
+
+      <h3 class="section-title">
+        Customer Information
+      </h3>
+
+      <input
+        type="text"
+        id="name"
+        placeholder="Full Name"
+      >
+
+      <input
+        type="tel"
+        id="phone"
+        placeholder="Phone Number"
+      >
+
+      <input
+        type="email"
+        id="email"
+        placeholder="Email Address"
+      >
+
+      <h3 class="section-title">
+        Vehicle Information
+      </h3>
+
+      <select id="brand">
+
+        <option value="">
+          Select Brand
+        </option>
+
+      </select>
+
+      <select id="model">
+
+        <option value="">
+          Select Model
+        </option>
+
+      </select>
+
+      <select id="year">
+
+        <option value="">
+          Select Manufacturing Year
+        </option>
+
+      </select>
+
+      <h3 class="section-title">
+        Vehicle Inspection
+      </h3>
+
+      <!-- Dynamic Questions Load Here -->
+
+      <div id="dynamicQuestions">
+
+      </div>
+
+      <button
+        type="button"
+        onclick="calculateValue()"
+      >
+
+        Get EV Value
+
+      </button>
+
+    </div>
+
+    <div id="result">
+
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</body>
+
+</html>
