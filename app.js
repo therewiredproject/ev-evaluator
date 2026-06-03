@@ -549,12 +549,15 @@ const timestamp =
 new Date()
 .toLocaleString();
 
+const registrationNumber =
+  document.getElementById("registration number").value.trim();
+
 reportData = {
 
 name,
 phone,
 email,
-
+registrationNumber,
 brand,
 model,
 year,
@@ -584,6 +587,7 @@ await saveLead({
 name,
 phone,
 email,
+registrationNumber,
 
 brand,
 model,
@@ -648,6 +652,7 @@ document.getElementById("result").innerHTML =
   report.email +
   '</p>' +
 
+  '<p><strong>Registration Number:</strong> ' +
 '</div>' +
 
 '<div class="vehicle-section pdf-vehicle">' +
